@@ -184,6 +184,7 @@ QMake Project                 : qmake
 QML                           : qml
 Qu                            : qu
 R                             : r
+Quarto Markdown               : qmd
 Rebol                         : rebol
 Rexx                          : rexx ( rex rx the )
 Relax NG                      : rnc
@@ -214,7 +215,7 @@ Tcl/Tk                        : tcl ( itcl wish )
 TCSH                          : tcsh
 TeX and LaTeX                 : tex ( cls sty )
 TypeScript                    : ts
-Typst                          : typ
+Typst                         : typ
 Transact-SQL                  : tsql
 TTCN3                         : ttcn3
 Plain text                    : txt ( text )
