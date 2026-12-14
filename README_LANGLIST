@@ -214,6 +214,7 @@ Tcl/Tk                        : tcl ( itcl wish )
 TCSH                          : tcsh
 TeX and LaTeX                 : tex ( cls sty )
 TypeScript                    : ts
+Typst                          : typ
 Transact-SQL                  : tsql
 TTCN3                         : ttcn3
 Plain text                    : txt ( text )
